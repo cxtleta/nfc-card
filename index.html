@@ -1,0 +1,316 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Business Card</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f6f0;
+    color: #242424;
+}
+
+.container {
+    max-width: 430px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+.header {
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #d5a43b;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b58a31;
+    background: white;
+    font-size: 13px;
+    overflow: hidden;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 14px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 17px;
+    margin-bottom: 13px;
+    border: 1px solid #ead9b5;
+    box-shadow: 0 4px 12px #00000008;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #222;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #f8f1df;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 14px;
+    font-size: 22px;
+}
+
+.wifi {
+    text-align: center;
+}
+
+.password {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-top: 12px;
+    background: #fff8e9;
+    border: 1px dashed #d5a43b;
+    border-radius: 10px;
+    color: #9b711e;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.info {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.footer {
+    text-align: center;
+    color: #aaa;
+    font-size: 12px;
+    padding: 20px;
+}
+
+/* ОФОРМЛЕНИЕ ЛОГОТИПОВ ПРИЛОЖЕНИЙ */
+
+.socials {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 13px;
+}
+
+.social {
+    text-decoration: none;
+    color: #222;
+    background: white;
+    border: 1px solid #e4c77f;
+    border-radius: 17px;
+    padding: 18px 5px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 4px 12px #00000008;
+}
+
+.social svg {
+    width: 48px;
+    height: 48px;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.social small {
+    display: block;
+    font-size: 11px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header class="header">
+
+        <!-- ССЫЛКА НА ФОТО ЛОГОТИПА -->
+        <div class="logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj62nZ6X4_OrAZGu3PplXZYrg9Gm2Bb_iKkbRtdaQxs_ipM2YVKdGDq_4H&s=10"
+                 alt="Логотип заведения">
+        </div>
+
+        <h1>НАЗВАНИЕ ЗАВЕДЕНИЯ</h1>
+        <div class="subtitle">Добро пожаловать!</div>
+    </header>
+
+    <!-- СОЦИАЛЬНЫЕ СЕТИ -->
+
+    <div class="socials">
+
+        <!-- INSTAGRAM -->
+        <a class="social"
+        href="https://instagram.com/YOUR_LINK"
+        target="_blank">
+
+            <svg viewBox="0 0 48 48" fill="none">
+                <defs>
+                    <linearGradient id="ig"
+                    x1="5" y1="45" x2="43" y2="3">
+                        <stop stop-color="#ffb000"/>
+                        <stop offset=".5" stop-color="#ed168c"/>
+                        <stop offset="1" stop-color="#713cff"/>
+                    </linearGradient>
+                </defs>
+
+                <rect x="3" y="3" width="42" height="42"
+                rx="12" fill="url(#ig)"/>
+
+                <rect x="11" y="11" width="26" height="26"
+                rx="8" stroke="white" stroke-width="3"/>
+
+                <circle cx="24" cy="24" r="7"
+                stroke="white" stroke-width="3"/>
+
+                <circle cx="33" cy="15" r="2" fill="white"/>
+            </svg>
+
+            Instagram
+
+        </a>
+
+        <!-- WHATSAPP -->
+        <a class="social"
+        href="https://wa.me/YOUR_NUMBER"
+        target="_blank">
+
+            <svg viewBox="0 0 48 48">
+                <path fill="#25D366"
+                d="M24 4a19 19 0 0 0-16 29L5 44l11-3a19 19 0 1 0 8-37z"/>
+
+                <path fill="white"
+                d="M18 14c-2-1-4 3-4 5 0 5 8 14 14 14 3 0 6-3 5-5l-6-3-3 3c-3-1-6-4-7-7l2-3z"/>
+            </svg>
+
+            WhatsApp
+
+        </a>
+
+        <!-- 2GIS -->
+        <a class="social"
+        href="YOUR_2GIS_REVIEW_LINK"
+        target="_blank">
+
+            <svg viewBox="0 0 48 48">
+                <rect x="3" y="3" width="42" height="42"
+                rx="11" fill="#75C900"/>
+
+                <path d="M3 15H45V25H3Z"
+                fill="#FFD500"/>
+
+                <path d="M24 10C16 10 12 16 12 22C12 30 24 39 24 39S36 30 36 22C36 16 32 10 24 10Z"
+                fill="#168CE5" stroke="white" stroke-width="2"/>
+            </svg>
+
+            2GIS
+            <small>Оставить отзыв</small>
+
+        </a>
+
+    </div>
+
+    <!-- WI-FI -->
+
+    <div class="card wifi">
+        <h3>📶 Azik</h3>
+        <p>Нажмите, чтобы скопировать пароль</p>
+
+        <button class="password" onclick="copyPassword()">
+            🔑 29012011
+        </button>
+
+        <p id="message"></p>
+    </div>
+
+    <!-- О НАС -->
+
+    <div class="card info">
+        <h3>О нас</h3>
+        <p>
+            Добро пожаловать в наше заведение!
+            Здесь вы можете добавить информацию
+            о компании, услугах и преимуществах.
+        </p>
+    </div>
+
+    <!-- АДРЕС И ВРЕМЯ -->
+
+    <div class="card info">
+        <h3>📍 Наш адрес</h3>
+        <p>ВАШ АДРЕС</p>
+
+        <h3>🕒 Время работы</h3>
+        <p>
+            Пн – Пт: 09:00 – 22:00<br>
+            Сб – Вс: 10:00 – 23:00
+        </p>
+
+        <a href="YOUR_MAP_LINK" target="_blank">
+            Открыть карту →
+        </a>
+    </div>
+
+    <div class="footer">
+        © 2026 НАЗВАНИЕ ЗАВЕДЕНИЯ
+    </div>
+
+</div>
+
+<script>
+function copyPassword() {
+    const password = "29012011";
+
+    navigator.clipboard.writeText(password)
+    .then(() => {
+        document.getElementById("message").innerText =
+            "✓ Пароль скопирован!";
+    })
+    .catch(() => {
+        document.getElementById("message").innerText =
+            "Не удалось скопировать пароль";
+    });
+}
+</script>
+
+</body>
+</html>
